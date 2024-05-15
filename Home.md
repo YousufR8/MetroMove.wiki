@@ -1,16 +1,1 @@
-Welcome to the MetroMove wiki!
-![Audi](https://github.com/YousufR8/MetroMove/assets/111895919/bb7249e6-047e-4b52-afed-c97293c1c698)
-![background](https://github.com/YousufR8/MetroMove/assets/111895919/dd3ce076-638f-4181-bf38-3be21dba7070)
-![CabHUB](https://github.com/YousufR8/MetroMove/assets/111895919/88430fc1-ab34-41d3-8e48-919c79a73f9d)
-![carmain](https://github.com/YousufR8/MetroMove/assets/111895919/813a5d1e-df38-4247-87b7-ae9b2e645df4)
-![Corvette](https://github.com/YousufR8/MetroMove/assets/111895919/0d08e6ad-a21c-4767-bbcf-a2fc1edf526c)
-![image1](https://github.com/YousufR8/MetroMove/assets/111895919/2be3afaa-4358-4cc8-b71c-35d0b2e2822c)
-![image2](https://github.com/YousufR8/MetroMove/assets/111895919/d505f163-f71a-4776-84aa-171b71c4ee53)
-![image3](https://github.com/YousufR8/MetroMove/assets/111895919/04ef39bc-e5ac-4054-8ca5-240995201fc8)
-![jhon](https://github.com/YousufR8/MetroMove/assets/111895919/66011ae5-99bc-47d9-82f5-b3100501063a)
-![Lambo](https://github.com/YousufR8/MetroMove/assets/111895919/83b99c01-8687-4e39-9b64-1707dcefcfcf)
-![Rolly](https://github.com/YousufR8/MetroMove/assets/111895919/dd63066e-71e2-4674-9665-0fda8c3a8c1e)
-![secbg](https://github.com/YousufR8/MetroMove/assets/111895919/de1ae351-39d6-4e59-a532-9eabe180068a)
-![Super taxi car](https://github.com/YousufR8/MetroMove/assets/111895919/9ad06c77-4858-4fce-a9d6-f613c70c2edc)
-![testimonial back](https://github.com/YousufR8/MetroMove/assets/111895919/6e9a32ff-65b2-4cca-b961-7cad54fcd2c5)
-![Toyota](https://github.com/YousufR8/MetroMove/assets/111895919/08e44435-7a16-48f2-9c02-c3fa97b6194c)
+
